@@ -1,6 +1,6 @@
 [package]
 name        = "httpsig-nv"
-version     = "0.1.0"
+version     = "0.1.1"
 description = "HTTP Message Signatures for novo-lang, RFC 9421: the signature base built from derived components (@method, @target-uri, @authority, @scheme, @request-target, @path, @query, @query-param, @status) and field components (the sf, key, bs, tr and req parameters), the Signature-Input, Signature and Accept-Signature fields as structured fields, and signing and verification with hmac-sha256, ed25519 and ecdsa-p256-sha256, with rsa-v1_5-sha256 verification. The message is a record the caller fills; there is no HTTP library and no I/O."
 license     = "Apache-2.0"
 stability   = "experimental"
@@ -19,7 +19,7 @@ category    = "networking"
 tags        = ["http-message-signatures", "rfc9421", "http", "signature", "hmac", "ed25519", "ecdsa", "structured-fields", "sans-io"]
 repository  = "https://github.com/novolang/httpsig-nv"
 maintainers = ["novo-lang"]
-novo        = ">= 0.23.0"
+novo        = ">= 0.26.3"
 
 # A library: no `main`, so `novo pkg build` type-checks and
 # effect-checks every module under `src/` and writes no binary.
